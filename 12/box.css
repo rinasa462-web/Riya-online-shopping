@@ -1,0 +1,57 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.box {
+    width: 150px;
+    height: 100px;
+    padding: 20px;
+    text-align: center;
+}
+
+.a {
+    background-color: lightblue;
+}
+
+.b {
+    background-color: lightgreen;
+}
+
+.c {
+    background-color: lightcoral;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.box {
+    width: 150px;
+    height: 120px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.a {
+    background-color: lightblue;
+}
+
+.b {
+    background-color: lightgreen;
+}
+
+.c {
+    background-color: lightcoral;
+}

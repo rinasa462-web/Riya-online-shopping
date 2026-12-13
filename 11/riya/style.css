@@ -1,0 +1,315 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF8FA;
+    color: #49343D;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #F8C8DC;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    color: #754C45;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #654A53;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #E48CAE;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    padding: 8px;
+}
+
+nav a:hover {
+    background-color: #754C45;
+    border-radius: 5px;
+}
+
+/* MAIN CONTENT */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(228, 140, 174, 0.15);
+}
+
+/* SECTIONS */
+section {
+    padding: 20px 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #E48CAE;
+    margin-bottom: 15px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* IMAGES */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* HOME BANNER */
+img[alt="Riya Online Shopping fashion and gift banner"] {
+    width: 100%;
+    max-width: 800px;
+}
+
+/* SHOP IMAGES */
+img[alt="Beautiful fashionable dress"],
+img[alt="Stylish top"],
+img[alt="Fashionable jeans"],
+img[alt="Beautiful handbag"],
+img[alt="Stylish shoes"],
+img[alt="Fashion jewelry"] {
+    display: inline-block;
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    margin: 12px;
+    vertical-align: middle;
+}
+
+/* LISTS */
+ul {
+    display: inline-block;
+    text-align: left;
+    padding-left: 25px;
+    margin: 15px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px auto;
+}
+
+th {
+    background-color: #E48CAE;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    border: 1px solid #F8C8DC;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #FCE4EC;
+}
+
+/* CONTACT FORM */
+form {
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #FCE4EC;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #754C45;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #E48CAE;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #E48CAE;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    width: auto;
+    background-color: #E48CAE;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #754C45;
+}
+
+/* LINKS */
+a {
+    color: #C65F89;
+}
+
+a:hover {
+    color: #754C45;
+}
+
+/* MAP AND VIDEO */
+iframe {
+    display: block;
+    max-width: 100%;
+    margin: 25px auto;
+    border: none;
+    border-radius: 8px;
+}
+
+/* HORIZONTAL LINE */
+hr {
+    border: none;
+    border-top: 1px solid #F8C8DC;
+    margin: 20px 0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #E48CAE;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+        padding: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    img[alt="Beautiful fashionable dress"],
+    img[alt="Stylish top"],
+    img[alt="Fashionable jeans"],
+    img[alt="Beautiful handbag"],
+    img[alt="Stylish shoes"],
+    img[alt="Fashion jewelry"] {
+        width: 100%;
+        height: auto;
+        margin: 10px 0;
+    }
+}
+
+
+/* GIFT PACKAGE DESIGN */
+
+.gift-packages {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gift-card {
+    background-color: #FCE4EC;
+    width: 260px;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(228, 140, 174, 0.2);
+    transition: transform 0.3s;
+}
+
+.gift-card:hover {
+    transform: translateY(-5px);
+}
+
+/* SMALLER GIFT IMAGES */
+.gift-card img {
+    width: 180px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 0 auto 12px;
+}
+
+.gift-card h2 {
+    color: #E48CAE;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.gift-card p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.gift-card h3 {
+    color: #754C45;
+    font-size: 20px;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 600px) {
+    .gift-card {
+        width: 90%;
+        max-width: 280px;
+    }
+
+    .gift-card img {
+        width: 170px;
+        height: 150px;
+    }
+}
