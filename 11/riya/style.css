@@ -1,195 +1,164 @@
+Tsion Rep, [12/18/2026 12:43 PM]
+/* ==========================================
+   RIYA ONLINE SHOPPING WEBSITE
+   Complete CSS Styling
+========================================== */
 
-/* GENERAL SETTINGS */
+/* 1. GENERAL STYLES */
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
 body {
-    background-color: #FFF8FA;
+    margin: 0;
+    padding: 0;
+    background-color: #F4B3CC;
     color: #49343D;
     font-family: Arial, sans-serif;
     line-height: 1.6;
 }
 
-/* HEADER */
+/* 2. HEADER */
 header {
-    background-color: #F8C8DC;
+    background-color: #F0A2C0;
+    color: #754C45;
     text-align: center;
-    padding: 30px 15px;
+    padding: 35px 20px;
 }
 
 header h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 38px;
     color: #754C45;
-    font-size: 32px;
-    margin-bottom: 10px;
 }
 
 header p {
-    color: #654A53;
+    margin-top: 8px;
+    font-size: 16px;
+    color: #754C45;
 }
 
-/* NAVIGATION */
+/* 3. NAVIGATION BAR */
 nav {
     background-color: #E48CAE;
-    padding: 15px;
+    padding: 14px;
     text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav a {
-    color: white;
+    display: inline-block;
+    color: #FFFFFF;
     text-decoration: none;
     font-weight: bold;
-    margin: 0 15px;
-    padding: 8px;
+    padding: 10px 18px;
+    margin: 3px;
+    border-radius: 20px;
+    transition: 0.3s;
 }
 
 nav a:hover {
     background-color: #754C45;
-    border-radius: 5px;
+    color: #FFFFFF;
 }
 
-/* MAIN CONTENT */
+/* 4. MAIN CONTENT */
 main {
     width: 90%;
-    max-width: 1100px;
+    max-width: 1150px;
     margin: 30px auto;
-    background-color: white;
     padding: 25px;
+    background-color: #FFFFFF;
     border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(228, 140, 174, 0.15);
+    box-shadow: 0 4px 15px rgba(117, 76, 69, 0.12);
 }
 
-/* SECTIONS */
-section {
-    padding: 20px 10px;
-    margin-bottom: 20px;
-    text-align: center;
-}
-
-section h2 {
+/* 5. HEADINGS */
+h2 {
     color: #E48CAE;
-    margin-bottom: 15px;
-}
-
-section p {
-    margin-bottom: 12px;
-}
-
-/* IMAGES */
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    margin: 20px auto;
-    border-radius: 10px;
-}
-
-/* HOME BANNER */
-img[alt="Riya Online Shopping fashion and gift banner"] {
-    width: 100%;
-    max-width: 800px;
-}
-
-/* SHOP IMAGES */
-img[alt="Beautiful fashionable dress"],
-img[alt="Stylish top"],
-img[alt="Fashionable jeans"],
-img[alt="Beautiful handbag"],
-img[alt="Stylish shoes"],
-img[alt="Fashion jewelry"] {
-    display: inline-block;
-    width: 280px;
-    height: 280px;
-    object-fit: cover;
-    margin: 12px;
-    vertical-align: middle;
-}
-
-/* LISTS */
-ul {
-    display: inline-block;
-    text-align: left;
-    padding-left: 25px;
-    margin: 15px;
-}
-
-li {
-    margin-bottom: 10px;
-}
-
-/* TABLES */
-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 25px auto;
-}
-
-th {
-    background-color: #E48CAE;
-    color: white;
-    padding: 12px;
-}
-
-td {
-    border: 1px solid #F8C8DC;
-    padding: 12px;
+    font-family: Georgia, serif;
     text-align: center;
+    margin-bottom: 20px;
 }
 
-tr:nth-child(even) {
-    background-color: #FCE4EC;
-}
-
-/* CONTACT FORM */
-form {
-    max-width: 550px;
-    margin: 25px auto;
-    padding: 25px;
-    background-color: #FCE4EC;
-    border-radius: 10px;
-}
-
-label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: bold;
+h3 {
     color: #754C45;
 }
 
-input,
-textarea {
+/* 6. SECTIONS */
+section {
+    margin-bottom: 35px;
+    padding: 20px;
+}
+
+/* 7. GENERAL IMAGES */
+main img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 15px auto;
+}
+
+/* =========================================
+   HOME PAGE ONLY
+========================================= */
+
+/* Homepage banner image */
+main > img:first-of-type {
+    display: block;
     width: 100%;
-    padding: 12px;
-    margin-bottom: 15px;
-    border: 1px solid #E48CAE;
-    border-radius: 6px;
-    font-family: Arial, sans-serif;
+    max-width: 650px;
+    height: 320px;
+    object-fit: cover;
+    margin: 25px auto;
+    border: 4px solid #F0A2C0;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(117, 76, 69, 0.18);
+    transition: transform 0.4s, box-shadow 0.4s;
 }
 
-input:focus,
-textarea:focus {
-    outline: 2px solid #E48CAE;
+/* Banner hover effect */
+main > img:first-of-type:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 22px rgba(117, 76, 69, 0.25);
 }
 
-input[type="submit"],
-input[type="reset"] {
-    width: auto;
-    background-color: #E48CAE;
-    color: white;
-    border: none;
-    padding: 12px 22px;
-    cursor: pointer;
-    font-weight: bold;
+/* Homepage responsive image */
+@media screen and (max-width: 700px) {
+    main > img:first-of-type {
+        width: 100%;
+        height: 250px;
+    }
 }
 
-input[type="submit"]:hover,
-input[type="reset"]:hover {
-    background-color: #754C45;
+/* Shop product images */
+img[alt="Stylish top"],
+img[alt="Stylish jeans"],
+img[alt="Stylish handbag"],
+img[alt="Stylish shoes"],
+img[alt="Stylish jewelry"] {
+    display: block;
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    margin: 20px auto;
+    transition: transform 0.3s;
 }
 
-/* LINKS */
+/* Product image hover effect */
+img[alt="Stylish top"]:hover,
+img[alt="Stylish jeans"]:hover,
+img[alt="Stylish handbag"]:hover,
+img[alt="Stylish shoes"]:hover,
+img[alt="Stylish jewelry"]:hover {
+    transform: scale(1.04);
+}
+
+/* 8. LINKS */
 a {
     color: #C65F89;
 }
@@ -198,77 +167,54 @@ a:hover {
     color: #754C45;
 }
 
-/* MAP AND VIDEO */
-iframe {
-    display: block;
-    max-width: 100%;
-    margin: 25px auto;
-    border: none;
-    border-radius: 8px;
+/* 9. LISTS */
+ul {
+    padding-left: 25px;
 }
 
-/* HORIZONTAL LINE */
-hr {
-    border: none;
-    border-top: 1px solid #F8C8DC;
+li {
+    margin-bottom: 10px;
+}
+
+/* 10. TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
     margin: 20px 0;
 }
 
-/* FOOTER */
-footer {
+th {
     background-color: #E48CAE;
-    color: white;
+    color: #FFFFFF;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #F8C8DC;
     text-align: center;
-    padding: 20px;
-    margin-top: 30px;
 }
 
-/* MOBILE RESPONSIVE */
-@media (max-width: 600px) {
-    main {
-        width: 95%;
-        padding: 15px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
-
-    header h1 {
-        font-size: 25px;
-    }
-
-    img[alt="Beautiful fashionable dress"],
-    img[alt="Stylish top"],
-    img[alt="Fashionable jeans"],
-    img[alt="Beautiful handbag"],
-    img[alt="Stylish shoes"],
-    img[alt="Fashion jewelry"] {
-        width: 100%;
-        height: auto;
-        margin: 10px 0;
-    }
+tr:nth-child(even) {
+    background-color: #FCE4EC;
 }
 
-
-/* GIFT PACKAGE DESIGN */
-
+/* 11. GIFT PACKAGES */
 .gift-packages {
     display: flex;
-    justify-content: center;
-    align-items: stretch;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
 }
 
 .gift-card {
-    background-color: #FCE4EC;
-    width: 260px;
-    padding: 15px;
-    border-radius: 15px;
+    background-color: #F8C8DC;
+    padding: 20px;
+    border-radius: 12px;
     text-align: center;
-    box-shadow: 0 4px 12px rgba(228, 140, 174, 0.2);
+    flex: 1 1 250px;
+    max-width: 320px;
+    box-shadow: 0 3px 10px rgba(117, 76, 69, 0.10);
     transition: transform 0.3s;
 }
 
@@ -276,40 +222,628 @@ footer {
     transform: translateY(-5px);
 }
 
-/* SMALLER GIFT IMAGES */
 .gift-card img {
-    width: 180px;
-    height: 160px;
+    width: 100%;
+    height: 200px;
     object-fit: cover;
+}
+
+/* 12. FORMS */
+form {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+Tsion Rep, [12/18/2026 12:43 PM]
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 16px;
+    border: 1px solid #E48CAE;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border: 2px solid #C65F89;
+}
+
+button,
+input[type="submit"] {
+    background-color: #E48CAE;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #754C45;
+}
+
+/* 13. VIDEOS AND EMBEDDED CONTENT */
+video,
+iframe {
+    display: block;
+    width: 90%;
+    max-width: 650px;
+    margin: 20px auto;
     border-radius: 10px;
-    margin: 0 auto 12px;
 }
 
-.gift-card h2 {
-    color: #E48CAE;
-    font-size: 18px;
-    margin-bottom: 10px;
+figure {
+    text-align: center;
 }
 
-.gift-card p {
-    font-size: 14px;
-    margin-bottom: 12px;
+/* Center shop page video */
+video {
+    display: block;
+    width: 90%;
+    max-width: 650px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-.gift-card h3 {
-    color: #754C45;
-    font-size: 20px;
+/* Center the video container */
+video,
+video + p,
+figure,
+.video-container {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-/* MOBILE VIEW */
-@media (max-width: 600px) {
+/* Center videos inside sections */
+section video {
+    display: block;
+    margin: 20px auto;
+}
+
+/* =================================
+   PINTEREST VIDEO
+================================= */
+
+/* Center Pinterest iframe */
+iframe[src*="pinterest.com"] {
+    display: block;
+    width: 345px;
+    max-width: 100%;
+    height: 714px;
+    margin: 20px auto !important;
+    border: 3px solid #F0A2C0;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(117, 76, 69, 0.2);
+}
+
+/* 14. FOOTER */
+footer {
+    background-color: #E48CAE;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+    margin-top: 35px;
+}
+
+footer a {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+/* 15. RESPONSIVE DESIGN */
+@media screen and (max-width: 700px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px auto;
+    }
+
+    main {
+        width: 95%;
+        padding: 12px;
+    }
+
+    section {
+        padding: 10px;
+    }
+
+    main > img:first-of-type {
+        width: 100%;
+        height: 250px;
+    }
+
+    .gift-packages {
+        flex-direction: column;
+        align-items: center;
+    }
+
     .gift-card {
-        width: 90%;
+        width: 100%;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    img[alt="Stylish top"],
+    img[alt="Stylish jeans"],
+    img[alt="Stylish handbag"],
+    img[alt="Stylish shoes"],
+    img[alt="Stylish jewelry"] {
+        width: 100%;
         max-width: 280px;
     }
 
-    .gift-card img {
-        width: 170px;
-        height: 150px;
+    video,
+    iframe {
+        width: 100%;
     }
+}
+
+/* =========================================
+   GIFT PACKAGES PAGE
+========================================= */
+
+/* Gift page introduction */
+main section:first-child {
+    text-align: center;
+    padding: 25px;
+}
+
+main section:first-child p {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 18px;
+    color: #754C45;
+    max-width: 700px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+/* Gift category headings */
+main section h2 {
+    font-family: Georgia, serif;
+    color: #754C45;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* Gift cards container */
+.gift-packages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    padding: 20px;
+}
+
+/* Individual gift cards */
+.gift-card {
+    background-color: #FCE4EC;
+    border: 2px solid #F0A2C0;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    flex: 1 1 280px;
+    max-width: 350px;
+    box-shadow: 0 5px 15px rgba(117, 76, 69, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Card hover effect */
+.gift-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 22px rgba(117, 76, 69, 0.25);
+    border-color: #E48CAE;
+}
+
+/* Gift package images */
+.gift-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 13px;
+    border: 4px solid #FFFFFF;
+    box-shadow: 0 4px 10px rgba(117, 76, 69, 0.15);
+    transition: transform 0.4s, filter 0.4s;
+}
+
+Tsion Rep, [12/18/2026 12:43 PM]
+/* Image hover effect */
+.gift-card img:hover {
+    transform: scale(1.04);
+    filter: brightness(1.08);
+}
+
+/* Gift names */
+.gift-card h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    color: #754C45;
+    margin: 18px 0 12px;
+}
+
+/* Gift descriptions */
+.gift-card p {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #49343D;
+    text-align: center;
+    min-height: 110px;
+}
+
+/* Gift prices */
+.gift-card h3 {
+    display: inline-block;
+    background-color: #E48CAE;
+    color: #FFFFFF;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    padding: 10px 25px;
+    border-radius: 25px;
+    margin-top: 15px;
+    box-shadow: 0 3px 8px rgba(117, 76, 69, 0.15);
+}
+
+/* Category section spacing */
+main section {
+    margin-bottom: 35px;
+}
+
+/* Responsive gift cards */
+@media screen and (max-width: 700px) {
+
+    .gift-packages {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .gift-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .gift-card img {
+        height: 220px;
+    }
+
+    .gift-card p {
+        min-height: auto;
+    }
+
+    main section:first-child p {
+        font-size: 16px;
+    }
+}
+
+/* =========================================
+   SHOP PAGE
+========================================= */
+
+/* Product gallery layout */
+.shop-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: center;
+    text-align: center;
+}
+
+/* Main collection heading */
+.shop-gallery > h2 {
+    grid-column: 1 / -1;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #754C45;
+    margin-bottom: 15px;
+}
+
+/* Product images */
+.shop-gallery > img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    margin: 0 auto;
+    padding: 8px;
+    background-color: #FFFFFF;
+    border: 2px solid #F0A2C0;
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(117, 76, 69, 0.15);
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+/* Product image hover effect */
+.shop-gallery > img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 22px rgba(117, 76, 69, 0.25);
+    border-color: #E48CAE;
+}
+
+/* Pinterest section inside Shop gallery */
+.shop-gallery > section {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 35px auto;
+    padding: 25px;
+    background-color: #FCE4EC;
+    border: 2px solid #F0A2C0;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(117, 76, 69, 0.12);
+}
+
+/* Pinterest heading */
+.shop-gallery > section h2 {
+    font-family: Georgia, serif;
+    color: #754C45;
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Shop page responsive design */
+@media screen and (max-width: 700px) {
+
+    .shop-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .shop-gallery > img {
+        height: 200px;
+    }
+
+    .shop-gallery > h2 {
+        font-size: 24px;
+    }
+
+    .shop-gallery > section {
+        padding: 12px;
+    }
+
+    iframe[src*="pinterest.com"] {
+        width: 100%;
+        max-width: 345px;
+        height: 650px;
+    }
+}
+
+@media screen and (max-width: 420px) {
+
+    .shop-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-gallery > img {
+        max-width: 300px;
+        height: 250px;
+    }
+}
+
+/* =========================================
+   HOME PAGE ONLY
+========================================= */
+
+/* Homepage introduction */
+main > section:first-child:has(img[alt="Riya Online Shopping fashion and gift banner"]) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Welcome heading */
+main > section:first-child:has(img[alt="Riya Online Shopping fashion and gift banner"]) h2 {
+    order: 1;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+Tsion Rep, [12/18/2026 12:43 PM]
+/* Banner image below heading */
+main > section:first-child:has(img[alt="Riya Online Shopping fashion and gift banner"]) img {
+    order: 2;
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin: 15px auto;
+    border: 4px solid #F0A2C0;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(117, 76, 69, 0.18);
+}
+
+/* Description below image */
+main > section:first-child:has(img[alt="Riya Online Shopping fashion and gift banner"]) p {
+    order: 3;
+    max-width: 750px;
+    margin: 15px auto;
+    font-size: 19px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+
+    main > section:first-child:has(img[alt="Riya Online Shopping fashion and gift banner"]) h2 {
+        font-size: 24px;
+    }
+
+    main > section:first-child:has(img[alt="Riya Online Shopping fashion and gift banner"]) p {
+        font-size: 16px;
+    }
+}
+
+/* =========================================
+   GIFT PAGE INTRODUCTION
+========================================= */
+
+.gift-intro {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.gift-intro h2 {
+    text-align: center;
+    color: #754C45;
+    font-family: Georgia, serif;
+}
+
+.gift-intro p {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #754C45;
+}
+
+/* Fix Gift page introduction */
+main > section.gift-intro {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+main > section.gift-intro > h2 {
+    text-align: center;
+    width: 100%;
+}
+
+main > section.gift-intro > p {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    margin: 15px auto;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #754C45;
+}
+
+/* =================================
+   ABOUT PAGE
+================================= */
+
+.about-page {
+    text-align: center;
+}
+
+.about-page section {
+    display: block;
+    text-align: center;
+    padding: 25px;
+}
+
+.about-page h2,
+.about-page p {
+    text-align: center;
+}
+
+.about-page h2 {
+    color: #754C45;
+}
+
+.about-page p {
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+.about-page ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+}
+
+/* =================================
+   CONTACT PAGE
+================================= */
+
+.contact-page {
+    text-align: center;
+}
+
+.contact-page section {
+    display: block;
+    text-align: center;
+    padding: 25px;
+}
+
+.contact-page h2,
+.contact-page p {
+    text-align: center;
+}
+
+.contact-page h2 {
+    color: #754C45;
+}
+
+.contact-page p {
+    line-height: 1.8;
+}
+
+/* Center the form */
+.contact-page form {
+    display: block;
+    max-width: 650px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* Center labels */
+.contact-page label {
+    display: block;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+/* Center input fields */
+.contact-page input:not([type="submit"]):not([type="reset"]),
+.contact-page textarea {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin: 8px auto 16px;
+}
+
+/* Center buttons */
+.contact-page input[type="submit"],
+.contact-page input[type="reset"] {
+    display: inline-block;
+    width: auto;
+    margin: 10px 5px;
+}
+/* Make Contact form fields taller */
+.contact-page input:not([type="submit"]):not([type="reset"]) {
+    height: 55px;
+}
+
+.contact-page textarea {
+    min-height: 180px;
+    resize: vertical;
 }
